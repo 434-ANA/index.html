@@ -1,0 +1,111 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F2E1D8;
+    color: white;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Encabezados */
+h1 {
+    font-size: 2.5rem;
+    color: #8d4925;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #8d4925;
+    margin-top: 20px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #9E735F;
+}
+
+/* Párrafos */
+p {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/* Línea separadora */
+hr {
+    border: 0;
+    height: 2px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Menú de navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rosybrown;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #465628;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #8F5438;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 1);
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #CFA891;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #BF7B50;
+}
+
+img {
+    border-radius: 4px;
+}
+
+/* Pie de página */
+footer,
+p:last-of-type {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #BF7B50;
+    margin-top: 40px;
+}
